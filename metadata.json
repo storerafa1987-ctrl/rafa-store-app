@@ -1,0 +1,6 @@
+{
+  "name": "Rafa Store — Moda, Accesorios & Belleza 3D",
+  "description": "Boutique de lujo interactiva en 3D con relojería, marroquinería artesanal, óptica y cuidado capilar premium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
