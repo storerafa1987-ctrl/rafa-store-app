@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --bg-canvas: #FAF8F5;
+    --bg-surface: #F2EFE9;
+    --ink-primary: #181615;
+    --ink-secondary: #5C554E;
+    --accent-gold: #A6824E;
+    --accent-bordeaux: #7A283B;
+    --hairline: rgba(24, 22, 21, 0.10);
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@keyframes rafaSilkDriftA {
+  0% {
+    transform: translate3d(-4%, -2%, 0) scale(1) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(6%, 4%, 0) scale(1.08) rotate(8deg);
+  }
+  100% {
+    transform: translate3d(-4%, -2%, 0) scale(1) rotate(0deg);
+  }
+}
+
+@keyframes rafaSilkDriftB {
+  0% {
+    transform: translate3d(5%, 3%, 0) scale(1.04) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(-6%, -5%, 0) scale(0.96) rotate(-9deg);
+  }
+  100% {
+    transform: translate3d(5%, 3%, 0) scale(1.04) rotate(0deg);
+  }
+}
+
+@keyframes rafaWaveFloat {
+  0% {
+    transform: translate3d(0, 0, 0) scaleX(1);
+  }
+  50% {
+    transform: translate3d(-2.5%, 14px, 0) scaleX(1.04);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scaleX(1);
+  }
+}
+
+@keyframes rafaMotePulse {
+  0%, 100% {
+    opacity: 0.28;
+    transform: translate3d(0, 0, 0) scale(0.9);
+  }
+  50% {
+    opacity: 0.72;
+    transform: translate3d(10px, -16px, 0) scale(1.25);
+  }
+}
+
+.animate-silk-a {
+  animation: rafaSilkDriftA 18s ease-in-out infinite;
+}
+
+.animate-silk-b {
+  animation: rafaSilkDriftB 22s ease-in-out infinite;
+}
+
+.animate-wave-float {
+  animation: rafaWaveFloat 16s ease-in-out infinite;
+}
+
+.animate-mote {
+  animation: rafaMotePulse 9s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
